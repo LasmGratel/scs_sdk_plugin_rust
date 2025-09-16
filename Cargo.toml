@@ -1,0 +1,11 @@
+[package]
+name = "scs_sdk_plugin"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+log = "0.4"
+tokio = { version = "~1.43", features = ["full"] }
