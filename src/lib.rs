@@ -50,7 +50,7 @@ impl Log for ScsLogger {
             //         return;
             //     }
             // };
-            let msg = format!("<{}> {}", record.level(), record.args());
+            let msg = format!("[{}] [{}] {}", record.target(), record.level(), record.args());
             (self.logger)(SCS_LOG_TYPE_message, CString::from_str(&msg).unwrap().as_ptr());
         }
     }
